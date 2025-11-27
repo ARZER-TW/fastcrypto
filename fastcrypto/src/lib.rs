@@ -99,6 +99,7 @@ pub mod aes;
 pub mod bls12381;
 #[cfg(feature = "experimental")]
 pub mod bulletproofs;
+pub mod dilithium;
 pub mod ed25519;
 pub mod encoding;
 pub mod error;
